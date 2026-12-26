@@ -66,6 +66,7 @@ No hardware? `python simulate.py` writes signals with a known flicker, interfere
 | `arduino/plume_logger/` | Reads the BMP280 50 times per second, without a library |
 | `arduino/analog_pin_probe/`, `i2c_pin_diag/`, `bmp280_test/` | Small sketches that check the wiring |
 | `record.py` | Saves the serial data and stops if the board gets hotter than 60 °C |
+| `windows/flicker.ps1`, `plume.ps1` | The PowerShell scripts that made these recordings, with a first evaluation on the screen |
 | `flicker.py` | Spectrum, strength in each band, peak rule, second-by-second check |
 | `plume.py` | Room temperature from a cooling curve, temperature rise at each height |
 | `simulate.py`, `test_candle.py` | Signals with a known answer, and tests that also repeat the numbers of the report from the recordings |
